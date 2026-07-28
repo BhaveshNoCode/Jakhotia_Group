@@ -1,0 +1,10 @@
+node_modules/
+.next/
+out/
+dist/
+.codex-*.log
+.codex-*.stdout.log
+.codex-*.stderr.log
+*.tgz
+.claude/
+tsconfig.tsbuildinfo

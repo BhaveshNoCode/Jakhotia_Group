@@ -1,0 +1,23 @@
+import type { MetadataRoute } from "next";
+import { site } from "@/lib/site";
+
+export default function sitemap(): MetadataRoute.Sitemap {
+  const routes = [
+    "",
+    "/about",
+    "/manufacturer-of-pp-woven-sacks",
+    "/distribution-of-titan-fastrack-sonata",
+    "/logistics-and-transport-business",
+    "/careers",
+    "/jakhotia-group-plant-gallery",
+    "/logistics-and-transport",
+    "/contact",
+  ];
+  const now = new Date();
+  return routes.map((r) => ({
+    url: `${site.url}${r}`,
+    lastModified: now,
+    changeFrequency: "monthly",
+    priority: r === "" ? 1 : 0.7,
+  }));
+}
