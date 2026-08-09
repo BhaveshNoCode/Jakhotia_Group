@@ -5,7 +5,7 @@ export const site = {
   tagline: "Manufacturer of PP Woven Sacks.",
   url: "https://jakhotiagroup.com",
   email: "info@jakhotiagroup.com",
-  phone: "040 2344 1966",
+  phone: "+91 9440480000",
   logo: "/images/logo.jpeg",
 };
 
@@ -35,24 +35,19 @@ export const nav = [
 
 export const heroSlides = [
   {
-    overline: "THE ULTIMATE GOAL",
-    title: "Supplying and Manufacturer of PP Woven Sacks.",
+    overline: "JAKHOTIA GROUP",
+    title: "Manufacturer of PP Woven Sacks with Top Class Equipment",
     image: "/images/business/slider-imp.jpg",
   },
   {
     overline: "PP WOVEN SACKS",
     title: "Supplier and Exporter of PP Woven Sacks",
-    image: "/images/business/loom.jpg",
-  },
-  {
-    overline: "JAKHOTIA PLANT",
-    title: "We are manufacturing products with world class quality.",
     image: "/images/business/slider-ultratech.jpg",
   },
   {
-    overline: "JAKHOTIA GROUP",
-    title: "Manufacturer of PP Woven Sacks with Top Class Equipment's",
-    image: "/images/business/slider-imp.jpg",
+    overline: "JAKHOTIA PLANT",
+    title: "We are manufacturing products with world class quality",
+    image: "/images/business/loom.jpg",
   },
 ];
 

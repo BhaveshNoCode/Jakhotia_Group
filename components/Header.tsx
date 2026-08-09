@@ -48,7 +48,7 @@ export function Header() {
             <a href={`mailto:${site.email}`} className="transition-colors hover:text-green-bright">
               {site.email}
             </a>
-            <a href="tel:04023441966" className="transition-colors hover:text-green-bright">
+            <a href="tel:+919440480000" className="transition-colors hover:text-green-bright">
               Phone: {site.phone}
             </a>
           </div>
@@ -68,7 +68,7 @@ export function Header() {
                 fill
                 priority
                 sizes="56px"
-                className="translate-y-[10%] scale-[2.2] object-contain"
+                className="scale-[1.45] object-contain"
               />
             </span>
             <span className="hidden leading-none sm:block">
@@ -191,7 +191,7 @@ export function Header() {
 
               <div className="flex flex-col gap-1 border-t border-white/10 pt-6 text-[0.76rem] text-white/60">
                 <a href={`mailto:${site.email}`}>{site.email}</a>
-                <a href="tel:04023441966">Phone: {site.phone}</a>
+                <a href="tel:+919440480000">Phone: {site.phone}</a>
               </div>
             </div>
           </motion.div>
