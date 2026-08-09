@@ -68,7 +68,7 @@ export function Header() {
                 fill
                 priority
                 sizes="56px"
-                className="scale-[1.45] object-contain"
+                className="translate-y-[20%] scale-[1.75] object-contain"
               />
             </span>
             <span className="hidden leading-none sm:block">

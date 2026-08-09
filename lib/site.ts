@@ -60,8 +60,8 @@ export const whatWeDo = [
   },
   {
     title: "Distribution of Titan, Fastrack, Sonata.",
-    body: "Distribution of Titan, Fastrack & Sonata watches and Accessories like Belt, Wallets, Bags,& Skin Fragrance For Hyderabad & Secundrabad and Districts of Telangana",
-    image: "/images/business/watches.jpg",
+    body: "Distribution of Titan, Fastrack & Sonata watches for twin cities of Hyderabad & Secunderabad and Districts of Telangana.",
+    image: "/images/business/kma.jpg",
     href: "/distribution-of-titan-fastrack-sonata",
   },
   {
@@ -74,15 +74,13 @@ export const whatWeDo = [
 
 export const whatWeDoSummary = [
   "Manufacturer of PP Woven Sacks.",
-  "Distribution of Titan, Fastrack,& Sonata watches and Accessories like Belt, Wallets, Bags,& Skin Fragrance For twin cities of Hyderabad & Secundrabad and Districts of Telangana .",
+  "Distribution of Titan, Fastrack & Sonata watches for twin cities of Hyderabad & Secunderabad and Districts of Telangana.",
   "IOC Petrol Pump At Peddapalli & Logistics",
 ];
 
 export const whyWeDoIt = [
   "Honest and trustworthy in all our relationships.",
   "Fair to and considerate in our treatment of fellow employees, customers and suppliers.",
-  "Proactive to our company.",
-  "Co-operative and constructive in all work undertaken.",
   "Safe in our work practices to the environment and fellow employees.",
 ];
 
@@ -94,18 +92,18 @@ export const mission =
 
 export const values = [
   "Honest and trustworthy in all our relationships.",
-  "Fair to and considerate in our treatment of fellow employees, customers and suppliers.",
   "Provide Quality product & services",
+  "Maintain safe and healthy working environments",
+  "Fair to and considerate in our treatment of fellow employees, customers and suppliers.",
   "Reward employees on merit and promote team work",
   "Continuosly train our employees & improve our process",
-  "Maintain safe and healthy working environments",
 ];
 
 export const about = {
   intro: "Jakhotia group is owned by Jakhotia Family. Group is diversified in :",
   divisions: [
     "Manufacturer of PP Woven Sacks.",
-    "Distribution of Titan, Fastrack,& Sonata watches and Accessories like Belt, Wallets, Bags,& Skin Fragrance For twin cities of Hyderabad & Secundrabad and Districts of Telangana .",
+    "Distribution of Titan, Fastrack & Sonata watches for twin cities of Hyderabad & Secunderabad and Districts of Telangana.",
     "IOC Petrol Pump At Peddapalli & Logistics",
     "Compounding additives",
   ],
@@ -181,7 +179,7 @@ export const process = {
 };
 
 export const watchDistribution =
-  "Jakhotia Group is into Distribution of Titan, Fastrack,& Sonata watches and Accessories like Belt, Wallets, Bags,& Skin Fragrance For twin cities of Hyderabad & Secundrabad and Districts of Telangana";
+  "Distribution of Titan, Fastrack & Sonata watches for twin cities of Hyderabad & Secunderabad and Districts of Telangana.";
 
 export const logisticsBusiness =
   "Jakhotia group of companies runs IOC Petrol Pump At Peddapalli and Logistics and transport Business";

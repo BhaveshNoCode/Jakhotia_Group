@@ -5,7 +5,6 @@ import { ClientsMarquee } from "@/components/Marquee";
 import { Reveal, RevealGroup, RevealItem } from "@/components/motion/Reveal";
 import {
   mission,
-  testimonial,
   values,
   vision,
   whatWeDo,
@@ -21,10 +20,7 @@ export default function HomePage() {
       <section className="section-space">
         <div className="container-x">
           <Reveal>
-            <span className="eyebrow">What do we do?</span>
-          </Reveal>
-          <Reveal delay={.08}>
-            <h2 className="mt-5 max-w-[9ch] text-[clamp(3.2rem,6vw,6rem)]">
+            <h2 className="whitespace-nowrap text-[clamp(2.7rem,6vw,6rem)]">
               What do we do?
             </h2>
           </Reveal>
@@ -103,8 +99,8 @@ export default function HomePage() {
             <Reveal>
               <article className="relative flex min-h-[31rem] flex-col justify-end overflow-hidden rounded-[2rem] bg-sand p-8 sm:p-10">
                 <span className="absolute right-6 top-1 font-serif text-[10rem] leading-none text-green-deep/[.06]">V</span>
-                <span className="eyebrow">OUR VISION</span>
-                <p className="relative mt-8 font-serif text-[clamp(1.7rem,3vw,2.55rem)] leading-[1.1] text-green-ink">
+                <span className="relative font-serif text-[clamp(2.25rem,3.4vw,3.25rem)] leading-none text-green-ink">Our Vision</span>
+                <p className="relative mt-7 text-[0.98rem] leading-7 text-muted">
                   {vision}
                 </p>
               </article>
@@ -113,8 +109,8 @@ export default function HomePage() {
             <Reveal delay={.08}>
               <article className="relative flex min-h-[31rem] flex-col justify-end overflow-hidden rounded-[2rem] bg-green-deep p-8 text-white sm:p-10">
                 <span className="absolute right-6 top-1 font-serif text-[10rem] leading-none text-white/[.06]">M</span>
-                <span className="eyebrow eyebrow-light">OUR MISSION</span>
-                <p className="relative mt-8 font-serif text-[clamp(1.55rem,2.6vw,2.2rem)] leading-[1.12] text-white/90">
+                <span className="relative font-serif text-[clamp(2.25rem,3.4vw,3.25rem)] leading-none text-white">Our Mission</span>
+                <p className="relative mt-7 text-[0.98rem] leading-7 text-white/70">
                   {mission}
                 </p>
               </article>
@@ -122,7 +118,7 @@ export default function HomePage() {
 
             <Reveal delay={.16}>
               <article className="surface-card min-h-[31rem] rounded-[2rem] p-8 sm:p-10">
-                <span className="eyebrow">OUR VALUES</span>
+                <span className="font-serif text-[clamp(2.25rem,3.4vw,3.25rem)] leading-none text-green-ink">Our Values</span>
                 <ul className="mt-8 space-y-5">
                   {values.map((item, index) => (
                     <li key={item} className="flex gap-4 border-t border-line pt-5 text-[0.82rem] leading-6 text-muted">
@@ -139,25 +135,6 @@ export default function HomePage() {
 
       <section className="border-y border-line bg-white/50 py-10">
         <ClientsMarquee />
-      </section>
-
-      <section className="section-space relative overflow-hidden bg-sand">
-        <div className="absolute left-1/2 top-1/2 h-[34rem] w-[34rem] -translate-x-1/2 -translate-y-1/2 rounded-full border border-green-deep/10" />
-        <div className="container-x relative text-center">
-          <Reveal>
-            <span className="eyebrow justify-center">Marching Towards Excellence...</span>
-          </Reveal>
-          <Reveal delay={.08}>
-            <blockquote className="mx-auto mt-9 max-w-5xl font-serif text-[clamp(2.1rem,4.7vw,4.7rem)] italic leading-[1.04] tracking-[-.03em] text-green-ink">
-              “{testimonial.quote}”
-            </blockquote>
-          </Reveal>
-          <Reveal delay={.16}>
-            <p className="mt-9 text-[0.68rem] font-bold tracking-[0.28em] text-green-deep">
-              {testimonial.author}
-            </p>
-          </Reveal>
-        </div>
       </section>
     </>
   );
