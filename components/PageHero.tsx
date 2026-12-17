@@ -11,7 +11,7 @@ export function PageHero({
 }: {
   title: string;
   image: string;
-  crumb: string;
+  crumb?: string;
   eyebrow?: string;
   subtitle?: string;
 }) {
@@ -24,13 +24,15 @@ export function PageHero({
       <div className="absolute -bottom-24 right-12 h-[23rem] w-[23rem] rounded-full border border-white/10" />
 
       <div className="container-x relative z-10">
-        <Reveal>
-          <nav className="mb-8 flex items-center gap-3 text-[0.64rem] font-bold uppercase tracking-[0.24em] text-white/55">
-            <Link href="/" className="transition-colors hover:text-green-bright">HOME</Link>
-            <span className="h-px w-7 bg-white/30" />
-            <span className="text-green-bright">{crumb}</span>
-          </nav>
-        </Reveal>
+        {crumb && (
+          <Reveal>
+            <nav className="mb-8 flex items-center gap-3 text-[0.64rem] font-bold uppercase tracking-[0.24em] text-white/55">
+              <Link href="/" className="transition-colors hover:text-green-bright">HOME</Link>
+              <span className="h-px w-7 bg-white/30" />
+              <span className="text-green-bright">{crumb}</span>
+            </nav>
+          </Reveal>
+        )}
         {eyebrow && (
           <Reveal delay={.06}>
             <span className="eyebrow eyebrow-light">{eyebrow}</span>

@@ -170,6 +170,12 @@ export const process = {
   ],
 };
 
+export const certifications = [
+  { name: "ISO 9001-2015", image: "/images/gallery/iso-9001.jpg" },
+  { name: "BIS – Bureau of Indian Standards", image: "/images/gallery/bis.jpg" },
+  { name: "EPR – Extended Producer Responsibility", image: "/images/gallery/epr.jpg" },
+];
+
 export const watchDistribution =
   "Distribution of Titan, Fastrack & Sonata watches for twin cities of Hyderabad & Secunderabad and Districts of Telangana.";
 

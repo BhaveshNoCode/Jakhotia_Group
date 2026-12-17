@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import { PageHero } from "@/components/PageHero";
 import { Reveal, RevealGroup, RevealItem } from "@/components/motion/Reveal";
-import { about, process } from "@/lib/site";
+import { about, certifications, process } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Manufacturer of PP Woven Sacks.",
@@ -14,24 +14,32 @@ export default function ManufacturerPage() {
   return (
     <>
       <PageHero
-        crumb="MANUFACTURER OF PP WOVEN SACKS."
-        title="Manufacturer of PP Woven Sacks."
+        title="WE ARE"
         image="/images/business/loom.jpg"
       />
 
       <section className="section-space">
         <div className="container-x grid items-center gap-[clamp(3rem,7vw,7rem)] lg:grid-cols-[.9fr_1.1fr]">
-          <Reveal>
-            <div className="relative mx-auto aspect-[4/5] w-full max-w-lg overflow-hidden rounded-[2rem] bg-white shadow-[0_40px_100px_-55px_rgba(16,37,27,.7)]">
-              <Image
-                src="/images/gallery/iso-9001.jpg"
-                alt="ISO 9001-2015"
-                fill
-                sizes="(max-width:1024px) 100vw, 42vw"
-                className="object-contain p-8"
-              />
-            </div>
-          </Reveal>
+          <RevealGroup className="mx-auto grid w-full max-w-lg grid-cols-2 gap-4">
+            {certifications.map((cert, index) => (
+              <RevealItem key={cert.image} className={index === 0 ? "col-span-2" : ""}>
+                <div
+                  className={[
+                    "relative overflow-hidden rounded-[2rem] bg-white shadow-[0_40px_100px_-55px_rgba(16,37,27,.7)]",
+                    index === 0 ? "aspect-[4/3]" : "aspect-square",
+                  ].join(" ")}
+                >
+                  <Image
+                    src={cert.image}
+                    alt={cert.name}
+                    fill
+                    sizes={index === 0 ? "(max-width:1024px) 100vw, 32rem" : "(max-width:1024px) 50vw, 16rem"}
+                    className={index === 0 ? "object-contain p-8" : "object-contain p-5"}
+                  />
+                </div>
+              </RevealItem>
+            ))}
+          </RevealGroup>
 
           <div>
             <Reveal>
