@@ -14,7 +14,7 @@ export default function ManufacturerPage() {
   return (
     <>
       <PageHero
-        title="WE ARE"
+        title="We Are"
         image="/images/business/loom.jpg"
       />
 
