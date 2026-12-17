@@ -13,7 +13,7 @@ export function Footer() {
           <div>
             <Link href="/" className="inline-flex items-center gap-4">
               <span className="relative h-16 w-16 overflow-hidden rounded-full bg-white">
-                <Image src={site.logo} alt="Jakhotia Group" fill sizes="64px" className="translate-y-[20%] scale-[1.75] object-contain" />
+                <Image src={site.logo} alt="Jakhotia Group" fill sizes="64px" className="logo-mark object-contain" />
               </span>
               <span>
                 <b className="block font-serif text-3xl leading-none">Jakhotia</b>

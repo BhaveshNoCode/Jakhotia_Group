@@ -33,22 +33,14 @@ export const nav = [
   { label: "CONTACT", href: "/contact" },
 ];
 
+/* One message shown on every hero slide; only the photo changes. */
+export const heroMessage =
+  "Manufacturer of PP Woven Sacks, AD - Star bags and BOPP Laminated Bags";
+
 export const heroSlides = [
-  {
-    overline: "JAKHOTIA GROUP",
-    title: "Manufacturer of PP Woven Sacks with Top Class Equipment",
-    image: "/images/business/slider-imp.jpg",
-  },
-  {
-    overline: "PP WOVEN SACKS",
-    title: "Supplier and Exporter of PP Woven Sacks",
-    image: "/images/business/slider-ultratech.jpg",
-  },
-  {
-    overline: "JAKHOTIA PLANT",
-    title: "We are manufacturing products with world class quality",
-    image: "/images/business/loom.jpg",
-  },
+  { image: "/images/business/slider-imp.jpg" },
+  { image: "/images/business/slider-ultratech.jpg" },
+  { image: "/images/business/loom.jpg" },
 ];
 
 export const whatWeDo = [

@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
-import { heroSlides } from "@/lib/site";
+import { heroMessage, heroSlides } from "@/lib/site";
 
 const ease = [0.16, 1, 0.3, 1] as const;
 
@@ -56,27 +56,19 @@ export function Hero() {
 
       <div className="container-x relative z-10 flex min-h-[100svh] items-end pb-[clamp(4.5rem,8vw,7rem)] pt-40">
         <div className="grid w-full items-end gap-12 lg:grid-cols-[1fr_auto]">
-          <AnimatePresence mode="wait">
-            <motion.div
-              key={active}
-              initial={{ opacity: 0, y: 36 }}
-              animate={{ opacity: 1, y: 0 }}
-              exit={{ opacity: 0, y: -20 }}
-              transition={{ duration: .85, ease }}
-              aria-live="polite"
-            >
-              <p className="mb-6 flex items-center gap-4 text-[0.68rem] font-bold uppercase tracking-[0.36em] text-green-bright">
-                <span className="h-px w-9 bg-current" />
-                {slide.overline}
-              </p>
-              <h1 className="display-title max-w-[12ch] text-white">
-                {slide.title}
-              </h1>
-              <Link href="/manufacturer-of-pp-woven-sacks" className="btn btn-primary mt-9">
-                READ MORE <span aria-hidden="true">↗</span>
-              </Link>
-            </motion.div>
-          </AnimatePresence>
+          <motion.div
+            initial={reduceMotion ? false : { opacity: 0, y: 36 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: .85, ease, delay: .2 }}
+          >
+            <h1 className="max-w-[20ch] font-serif text-[clamp(2.6rem,5.4vw,5.6rem)] font-medium leading-[0.95] tracking-[-0.04em] text-white">
+              {/* Non-breaking spaces keep "AD - Star" on one line. */}
+              {heroMessage.replace(" - ", " - ")}
+            </h1>
+            <Link href="/manufacturer-of-pp-woven-sacks" className="btn btn-primary mt-9">
+              READ MORE <span aria-hidden="true">↗</span>
+            </Link>
+          </motion.div>
 
           <div className="flex items-center gap-5 lg:flex-col lg:items-end">
             <span className="font-serif text-3xl tabular-nums">
@@ -109,7 +101,7 @@ export function Hero() {
       <div className="absolute inset-x-0 bottom-0 z-20 flex h-1">
         {heroSlides.map((item, index) => (
           <button
-            key={item.title}
+            key={item.image}
             type="button"
             onClick={() => setActive(index)}
             aria-label={`Slide ${index + 1}`}

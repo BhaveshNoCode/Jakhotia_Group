@@ -29,7 +29,7 @@ export function Preloader() {
               transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
               className="relative h-24 w-24 overflow-hidden rounded-full bg-white shadow-lg2"
             >
-              <Image src={site.logo} alt={site.name} fill priority sizes="96px" className="translate-y-[20%] scale-[1.75] object-contain" />
+              <Image src={site.logo} alt={site.name} fill priority sizes="96px" className="logo-mark object-contain" />
             </motion.div>
             <div className="h-[2px] w-44 overflow-hidden rounded bg-white/15">
               <div className="h-full w-2/5 animate-loadbar bg-gradient-to-r from-green-bright to-gold-soft" />
